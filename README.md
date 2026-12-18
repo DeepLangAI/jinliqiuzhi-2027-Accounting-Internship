@@ -1,6 +1,6 @@
 # 2027 财务实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的财务方向的实习岗位，共 100 个，每天自动更新。
+最近 30 天企业官网新发布的财务方向的实习岗位，共 99 个，每天自动更新。
 
 最近更新：2026-12-18（北京时间）
 
@@ -12,28 +12,46 @@
 
 | 方向 | 校招 | 实习 |
 |---|---|---|
-| 软件开发 | [软件开发校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Software-Engineer-Campus) | [软件开发实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Software-Engineer-Internship) |
-| 人工智能 | [人工智能校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-AI-Campus) | [人工智能实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-AI-Internship) |
-| 数据 | [数据校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Data-Campus) | [数据实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Data-Internship) |
-| 测试 | [测试校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-QA-Campus) | [测试实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-QA-Internship) |
-| 运维技术支持 | [运维技术支持校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-DevOps-Campus) | [运维技术支持实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-DevOps-Internship) |
-| 电子硬件 | [电子硬件校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Hardware-Campus) | [电子硬件实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Hardware-Internship) |
-| 产品经理 | [产品经理校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Product-Manager-Campus) | [产品经理实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Product-Manager-Internship) |
-| 运营客服 | [运营客服校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Operations-Campus) | [运营客服实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Operations-Internship) |
-| 市场营销 | [市场营销校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Marketing-Campus) | [市场营销实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Marketing-Internship) |
-| 财务 | [财务校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Accounting-Campus) | **本页** |
-| 销售 | [销售校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Sales-Campus) | [销售实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Sales-Internship) |
-| 证券基金期货 | — | [证券基金期货实习](https://github.com/DeepLangAI/jinliqiuzhi-2027-Securities-Internship) |
-| 机械 | [机械校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Mechanical-Campus) | — |
-| 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
-| 汽车 | [汽车校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Automotive-Campus) | — |
-| 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
+| 软件开发 | [软件开发校招](https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus) | [软件开发实习](https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship) |
+| 人工智能 | [人工智能校招](https://github.com/jinliqiuzhi/2027-AI-Campus) | [人工智能实习](https://github.com/jinliqiuzhi/2027-AI-Internship) |
+| 数据 | [数据校招](https://github.com/jinliqiuzhi/2027-Data-Campus) | [数据实习](https://github.com/jinliqiuzhi/2027-Data-Internship) |
+| 测试 | [测试校招](https://github.com/jinliqiuzhi/2027-QA-Campus) | [测试实习](https://github.com/jinliqiuzhi/2027-QA-Internship) |
+| 运维技术支持 | [运维技术支持校招](https://github.com/jinliqiuzhi/2027-DevOps-Campus) | [运维技术支持实习](https://github.com/jinliqiuzhi/2027-DevOps-Internship) |
+| 电子硬件 | [电子硬件校招](https://github.com/jinliqiuzhi/2027-Hardware-Campus) | [电子硬件实习](https://github.com/jinliqiuzhi/2027-Hardware-Internship) |
+| 产品经理 | [产品经理校招](https://github.com/jinliqiuzhi/2027-Product-Manager-Campus) | [产品经理实习](https://github.com/jinliqiuzhi/2027-Product-Manager-Internship) |
+| 运营客服 | [运营客服校招](https://github.com/jinliqiuzhi/2027-Operations-Campus) | [运营客服实习](https://github.com/jinliqiuzhi/2027-Operations-Internship) |
+| 市场营销 | [市场营销校招](https://github.com/jinliqiuzhi/2027-Marketing-Campus) | [市场营销实习](https://github.com/jinliqiuzhi/2027-Marketing-Internship) |
+| 财务 | [财务校招](https://github.com/jinliqiuzhi/2027-Accounting-Campus) | **本页** |
+| 销售 | [销售校招](https://github.com/jinliqiuzhi/2027-Sales-Campus) | [销售实习](https://github.com/jinliqiuzhi/2027-Sales-Internship) |
+| 证券基金期货 | — | [证券基金期货实习](https://github.com/jinliqiuzhi/2027-Securities-Internship) |
+| 机械 | [机械校招](https://github.com/jinliqiuzhi/2027-Mechanical-Campus) | — |
+| 电气自动化 | [电气自动化校招](https://github.com/jinliqiuzhi/2027-Electrical-Campus) | — |
+| 汽车 | [汽车校招](https://github.com/jinliqiuzhi/2027-Automotive-Campus) | — |
+| 生物医药 | [生物医药校招](https://github.com/jinliqiuzhi/2027-Biopharma-Campus) | — |
+| 技术项目管理 | [技术项目管理校招](https://github.com/jinliqiuzhi/2027-Project-Management-Campus) | — |
+| 人力资源 | [人力资源校招](https://github.com/jinliqiuzhi/2027-HR-Campus) | [人力资源实习](https://github.com/jinliqiuzhi/2027-HR-Internship) |
+| 行政 | [行政校招](https://github.com/jinliqiuzhi/2027-Admin-Campus) | [行政实习](https://github.com/jinliqiuzhi/2027-Admin-Internship) |
+| 法务 | [法务校招](https://github.com/jinliqiuzhi/2027-Legal-Campus) | — |
+| 金融银行保险 | [金融银行保险校招](https://github.com/jinliqiuzhi/2027-Finance-Campus) | [金融银行保险实习](https://github.com/jinliqiuzhi/2027-Finance-Internship) |
+| 设计 | — | [设计实习](https://github.com/jinliqiuzhi/2027-Design-Internship) |
+| 质量安全 | [质量安全校招](https://github.com/jinliqiuzhi/2027-Quality-Safety-Campus) | [质量安全实习](https://github.com/jinliqiuzhi/2027-Quality-Safety-Internship) |
+| 生产营运 | [生产营运校招](https://github.com/jinliqiuzhi/2027-Manufacturing-Ops-Campus) | — |
+| 化工 | [化工校招](https://github.com/jinliqiuzhi/2027-Chemical-Campus) | — |
+| 能源环保 | [能源环保校招](https://github.com/jinliqiuzhi/2027-Energy-Environment-Campus) | — |
+| 医疗临床 | [医疗临床校招](https://github.com/jinliqiuzhi/2027-Medical-Campus) | — |
+| 建筑工程 | [建筑工程校招](https://github.com/jinliqiuzhi/2027-Construction-Campus) | — |
+| 供应链物流 | [供应链物流校招](https://github.com/jinliqiuzhi/2027-Supply-Chain-Campus) | — |
+| 采购贸易 | [采购贸易校招](https://github.com/jinliqiuzhi/2027-Procurement-Trade-Campus) | — |
+| 教育培训 | [教育培训校招](https://github.com/jinliqiuzhi/2027-Education-Campus) | — |
+| 传媒影视直播 | [传媒影视直播校招](https://github.com/jinliqiuzhi/2027-Media-Campus) | [传媒影视直播实习](https://github.com/jinliqiuzhi/2027-Media-Internship) |
+| 咨询翻译法律 | [咨询翻译法律校招](https://github.com/jinliqiuzhi/2027-Consulting-Campus) | [咨询翻译法律实习](https://github.com/jinliqiuzhi/2027-Consulting-Internship) |
+| 零售餐饮服务 | [零售餐饮服务校招](https://github.com/jinliqiuzhi/2027-Service-Campus) | [零售餐饮服务实习](https://github.com/jinliqiuzhi/2027-Service-Internship) |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/jinliqiuzhi/2027-Jobs) | |
 
 ## 目录
 
 - [会计](#会计)（28）
-- [财务分析/财务BP](#财务分析财务bp)（18）
+- [财务分析/财务BP](#财务分析财务bp)（17）
 - [审计](#审计)（12）
 - [资金管理](#资金管理)（8）
 - [结算会计](#结算会计)（7）
@@ -83,7 +101,6 @@
 | 小米 | 售后财务BP实习生-2027届 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211339.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |
 | 小米 | 财务BP实习生-2027届 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211340.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |
 | 小红书 | 财务分析实习生 | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211694.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |
-| 博世 | 战略管控实习生 RBCD | 无锡 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208081.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |
 | 美团 | 综合分析实习生 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208124.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |
 | 快手 | 【留用实习】财务分析专员 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202513.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |
 | 小红书 | 电商财务分析实习生 | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201009.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP) |

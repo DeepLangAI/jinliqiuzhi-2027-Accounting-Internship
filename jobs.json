@@ -7,7 +7,7 @@
       "title": "Intern",
       "company": "UL Solutions",
       "brand": "UL Solutions",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/syJGC19UFbF4oj1lG13M3Bb.svg",
+      "company_logo_url": null,
       "company_tags": [
         "foreign"
       ],
@@ -1432,65 +1432,6 @@
       "last_seen_at": "2026-12-17T20:06:42.486005"
     },
     {
-      "id": 1208081,
-      "title": "战略管控实习生 RBCD",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/b4498bf7-8fa7-4f4b-a5c8-fcfda9ad68a4",
-      "status": "open",
-      "cities": [
-        "无锡"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "无锡"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "财务分析/财务BP",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "经济学",
-        "金融学类",
-        "金融学",
-        "会计学"
-      ],
-      "graduation_requirement": "学历背景：金融、会计、经济学等相关专业在读本科或硕士研究生。",
-      "major_requirement": "学历背景：金融、会计、经济学等相关专业在读本科或硕士研究生。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务基础知识",
-        "数字化工具",
-        "人工智能应用于财务场景",
-        "Excel"
-      ],
-      "posted_at": "2026-12-14T06:59:26",
-      "first_seen_at": "2026-12-14T21:20:50.574634",
-      "last_seen_at": "2026-12-17T21:15:03.565150"
-    },
-    {
       "id": 1207239,
       "title": "财务部实习生",
       "company": "Wutai Mountain Marriott Hotel",
@@ -1544,7 +1485,7 @@
       "title": "日常实习-运营实习生-ABC【MJ021030】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "internet",
         "unicorn",
@@ -2209,7 +2150,7 @@
       "title": "财务BP实习生-财务与经营管理部-MJ020995",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "internet",
         "unicorn",
@@ -2702,7 +2643,7 @@
       "title": "Finance Intern, Financial Planning & Analysis",
       "company": "Waters Corporation",
       "brand": "Waters Corporation",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "foreign"
       ],
@@ -2806,7 +2747,7 @@
       "title": "财务BP实习生-SFO-MJ020975",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "internet",
         "unicorn",
@@ -3008,7 +2949,7 @@
       "title": "财务实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "internet",
         "listed"
@@ -3477,7 +3418,7 @@
       "title": "日常实习-税务实习生-财务与经营管理部【MJ020939】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "internet",
         "unicorn",
@@ -3630,7 +3571,7 @@
       "title": "财务BP实习生-财务与经营管理部-MJ020929",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "internet",
         "unicorn",
@@ -4817,7 +4758,7 @@
       "title": "【Intern】财务实习生",
       "company": "安徽均胜汽车",
       "brand": "安徽均胜汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "unicorn"
       ],
@@ -5038,7 +4979,7 @@
       "title": "财务-财务实习生-海外-杭州",
       "company": "海康威视",
       "brand": "海康威视",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [
         "listed"
       ],
@@ -5550,7 +5491,7 @@
       "title": "业务岗实习生(J11747)",
       "company": "天职国际",
       "brand": "天职国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_logo_url": null,
       "company_tags": [],
       "url": "https://tzcpa.zhiye.com/intern/detail?jobAdId=7f9ca61c-d1ab-4169-82a6-a2e39b3ab42a",
       "status": "open",
