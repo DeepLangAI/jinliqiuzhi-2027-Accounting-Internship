@@ -1,8 +1,8 @@
 # 2027 财务实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的财务方向的实习岗位，共 99 个，每天自动更新。
+最近 30 天企业官网新发布的财务方向的实习岗位，共 96 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_accounting_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,20 +50,21 @@
 
 ## 目录
 
-- [会计](#会计)（28）
+- [会计](#会计)（29）
 - [财务分析/财务BP](#财务分析财务bp)（17）
-- [审计](#审计)（12）
+- [审计](#审计)（11）
 - [资金管理](#资金管理)（8）
 - [结算会计](#结算会计)（7）
 - [税务](#税务)（5）
 - [出纳](#出纳)（4）
 - [总账会计](#总账会计)（2）
-- [其他](#其他)（16）
+- [其他](#其他)（13）
 
 ## 会计
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 雄安人才服务 | 财务实习生（自招） | — | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215534.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1) |
 | 阿里巴巴 | 橙翼共享服务-差旅报销运营岗-西安 | 西安 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1) |
 | 中煤研究院 | 财务投资实习生 | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213561.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1) |
 | 商米科技 | 实习生 | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212388.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E4%BC%9A%E8%AE%A1) |
@@ -119,18 +120,17 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 顺丰 | 财务实习生 | — | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216437.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 中汇会计师事务所 | 盘点实习生（短期3-5天）(J11568) | — | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210954.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 富途控股 | 内部审计实习生（IT审计方向） | 深圳 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209071.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 深圳香蜜湖国际交流中心发展 | 审计岗（需提前实习） | 深圳 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210197.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 天健会计师事务所 | 【日常】财务审计实习生 | 南京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1206135.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 普华永道 | GRCD Intern | 成都 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197000.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
-| 立信会计师事务所 | 审计盘点实习生 | 深圳、惠州、东莞 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195709.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
+| 立信会计师事务所 | 审计盘点实习生 | 深圳、惠州、肇庆 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195709.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 致同 | 审计实习生 | 北京、上海、广州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1210986.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 天健会计师事务所 | 【日常】财务审计实习生 | 厦门 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1194332.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 安永 | CSDC Assurance-Others-FIS审计实习生-NWP-零散招聘-DL | 大连 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169301.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 | 民生人寿保险 | 审计类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158815.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
-| Deloitte China | 寒假实习生-FRM-审计与鉴证-北京 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1162564.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
-| Deloitte China | 寒假实习生-FRM-审计与鉴证-北京 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158467.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%AE%A1%E8%AE%A1) |
 
 ## 资金管理
 
@@ -189,7 +189,6 @@
 |---|---|---|---|---|---|
 | 云南省贵金属新材料控股集团 | 财务实习生 | 昆明 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212309.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | 爱芯元智 | 内控内审实习生 | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207152.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
-| 云南省贵金属新材料控股集团 | 实习生 | 昆明 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1196049.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | Four Points by Sheraton Guangzhou, Dongpu | 财务部实习生 | 广州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1187883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | 万豪 | Finance Trainee 财务实习生 | 金华 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188009.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | 中国太平 | 太平人寿广西分公司-北海中支-财务部实习生 | 北海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
@@ -200,9 +199,7 @@
 | 中节能太阳能科技 | 财务实习生 | 乌鲁木齐 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165256.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | 江西汇仁堂医药 | 财务实习生 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162688.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | 民生人寿保险 | 财务类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
-| 天职国际 | 业务岗实习生(J11747) | 郑州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158010.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=other) |
 | 万豪 | 财务部实习生 | 三亚 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209724.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E6%88%90%E6%9C%AC%E4%BC%9A%E8%AE%A1) |
-| 云南九机科技 | 财务实习生 | 贵阳 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156234.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_internship&utm_content=%E5%A4%96%E5%8B%A4%E4%BC%9A%E8%AE%A1) |
 
 ## 说明
 
